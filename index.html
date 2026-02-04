@@ -7,6 +7,47 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
+    <main>
+      <section class="container">
+        <h1>Nova Publicação</h1>
+        <p>
+          Simule uma postagem em tempo real consumindo a API JSONPlaceholder.
+        </p>
+
+        <form id="form-post">
+          <div class="input-group">
+            <label for="titulo">Título do Post</label>
+            <input
+              type="text"
+              id="titulo"
+              placeholder="Digite um título impactante..."
+              required
+            />
+          </div>
+
+          <div class="input-group">
+            <label for="conteudo">O que você está pensando?</label>
+            <textarea
+              id="conteudo"
+              rows="5"
+              placeholder="Escreva o conteúdo aqui..."
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" id="btn-enviar">Postar Agora</button>
+        </form>
+
+        <hr />
+
+        <article id="post-renderizado" class="post-card">
+          <h2 id="titulo-renderizar">Seu post aparecerá aqui...</h2>
+          <p id="conteudo-renderizar">
+            O conteúdo retornado pela API será exibido nesta área após o envio.
+          </p>
+        </article>
+      </section>
+    </main>
     <script src="main.js"></script>
   </body>
 </html>
